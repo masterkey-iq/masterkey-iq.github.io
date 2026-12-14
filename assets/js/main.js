@@ -2,6 +2,17 @@
 (function () {
   "use strict";
 
+  /* Splash / entry page — shown on every visit */
+  var splash = document.getElementById("splash");
+  var splashEnter = document.getElementById("splashEnter");
+  if (splash && splashEnter) {
+    splashEnter.addEventListener("click", function () {
+      splash.classList.add("gone");
+      document.body.classList.remove("splash-open");
+      window.setTimeout(function () { splash.style.display = "none"; }, 850);
+    });
+  }
+
   /* Mobile menu */
   var menuBtn = document.getElementById("menuBtn");
   var mobileMenu = document.getElementById("mobileMenu");
