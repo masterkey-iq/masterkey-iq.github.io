@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iqsd2020-ctrl.github.io/Web/sitemap.xml
