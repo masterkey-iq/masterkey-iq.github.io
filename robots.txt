@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iqsd2020-ctrl.github.io/Web/sitemap.xml
+Sitemap: https://masterkey-iq.github.io/sitemap.xml
