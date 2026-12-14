@@ -99,13 +99,12 @@ section{padding:94px 0}
 .brands{padding:60px 0;background:var(--sky-soft);border-block:1px solid var(--line);overflow:hidden}
 .brands h2{text-align:center;font-size:1.45rem;font-weight:900;color:var(--navy);margin-bottom:8px}
 .brands .sub{text-align:center;color:var(--muted);font-weight:700;margin-bottom:30px}
-.marquee-wrap{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.marquee{direction:ltr;display:flex;gap:17px;width:max-content;padding:6px 0;animation:scroll 42s linear infinite}
-.brands:hover .marquee{animation-play-state:paused}
-.brand-chip{background:#fff;border:1px solid #c9e4f8;border-radius:20px;box-shadow:var(--shadow-sm);width:158px;padding:19px 12px 14px;display:flex;flex-direction:column;align-items:center;gap:11px;flex:0 0 auto}
+.marquee-wrap{overflow:visible}
+.marquee{direction:ltr;display:grid;grid-template-columns:repeat(8,1fr);gap:16px;padding:6px 0}
+.brand-chip{background:#fff;border:1px solid #c9e4f8;border-radius:20px;box-shadow:var(--shadow-sm);padding:19px 8px 14px;display:flex;flex-direction:column;align-items:center;gap:11px;transition:.25s}
+.brand-chip:hover{transform:translateY(-4px);border-color:#9fd0f5}
 .brand-chip img{width:52px;height:52px;object-fit:contain}
 .brand-chip span{font-weight:800;letter-spacing:.07em;color:var(--navy);font-size:.86rem}
-@keyframes scroll{to{transform:translateX(-50%)}}
 
 /* Features */
 .feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:62px;align-items:center}
@@ -200,6 +199,7 @@ footer .brand img.logo{width:66px;height:66px}
   .hero-photo>img{height:440px}
   .svc-grid{grid-template-columns:repeat(2,1fr)}
   .gal-grid{grid-template-columns:repeat(3,1fr)}
+  .marquee{grid-template-columns:repeat(6,1fr)}
   .loc-card{grid-template-columns:1fr}
   .feat-photo img{height:470px}
   .topbar-in{justify-content:center}
@@ -227,6 +227,10 @@ footer .brand img.logo{width:66px;height:66px}
   .svc{padding:30px 24px}
   .svc img.ic{width:92px;height:92px}
   .gal-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .marquee{grid-template-columns:repeat(4,1fr);gap:11px}
+  .brand-chip{padding:15px 4px 11px;border-radius:16px}
+  .brand-chip img{width:40px;height:40px}
+  .brand-chip span{font-size:.72rem}
   .gal-grid img{height:185px}
   .feat{padding:16px}
   .feat img{flex-basis:68px;width:68px;height:68px}

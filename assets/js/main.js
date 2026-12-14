@@ -18,11 +18,6 @@
     });
   }
 
-  /* Brands marquee: duplicate the list for a seamless loop */
-  var marquee = document.getElementById("brandMarquee");
-  if (marquee) {
-    marquee.innerHTML += marquee.innerHTML;
-  }
 
   /* Gallery — repository photos use relative paths; the seven
      external images from the original page are preserved as links. */
